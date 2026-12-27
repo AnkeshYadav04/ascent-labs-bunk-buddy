@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bunk Buddy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="card">
+    <h1>Bunk Buddy</h1>
+    <p class="subtitle">Check your 75% attendance status instantly.</p>
+
+    <label for="total">Total Classes Held:</label>
+    <input type="number" id="total" placeholder="Example: 40" min="1">
+
+    <label for="attended">Classes Attended:</label>
+    <input type="number" id="attended" placeholder="Example: 32" min="0">
+
+    <button onclick="calculateAttendance()">Calculate</button>
+
+    <!-- Result will show up here -->
+    <div id="result" class="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f2f4f8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.card {
+  background-color: white;
+  padding: 45px 40px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  width: 100%;
+  max-width: 500px; /* Made the box much wider */
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+h1 {
+  margin: 0 0 10px 0;
+  font-size: 32px; /* Bigger title */
+  color: #1f3c88;
+}
+
+.subtitle {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 28px;
+}
+
+label {
+  display: block;
+  text-align: left;
+  font-weight: bold;
+  margin-top: 16px;
+  font-size: 15px;
+}
+
+input {
+  width: 100%;
+  padding: 14px; /* Taller input boxes */
+  margin-top: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+  font-size: 17px;
+}
+
+button {
+  width: 100%;
+  padding: 15px; /* Bigger button */
+  margin-top: 26px;
+  background-color: #1f3c88;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #162b63;
+}
+
+.result {
+  margin-top: 24px;
+  font-size: 17px;
+  line-height: 1.6;
+  padding: 16px;
+  border-radius: 6px;
+}
+
+.safe {
+  background-color: #e6f7ec;
+  color: #146c38;
+}
+
+.danger {
+  background-color: #fdecea;
+  color: #a12622;
+}
